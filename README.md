@@ -4,9 +4,9 @@ My LeetCode solutions, automatically synced from [LeetCode](https://leetcode.com
 
 ## 📊 Statistics
 
-- **Total Problems Solved:** 16
+- **Total Problems Solved:** 17
 - **Easy:** 8 🟢
-- **Medium:** 8 🟡
+- **Medium:** 9 🟡
 - **Hard:** 0 🔴
 
 ## 📝 Problems
@@ -29,6 +29,7 @@ My LeetCode solutions, automatically synced from [LeetCode](https://leetcode.com
 | [238. Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/submissions/1978630837/) | 🟡 Medium | python3 | 2026-04-14 |
 | [347. Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/) | 🟡 Medium | python3 | 2026-04-13 |
 | [49. Group Anagrams](https://leetcode.com/problems/group-anagrams/) | 🟡 Medium | python3 | 2026-04-13 |
+| [75. Sort Colors](https://leetcode.com/problems/sort-colors/) | 🟡 Medium | python3 | 2026-12-06 |
 
 ---
 
