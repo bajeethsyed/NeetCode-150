@@ -4,8 +4,8 @@ My LeetCode solutions, automatically synced from [LeetCode](https://leetcode.com
 
 ## 📊 Statistics
 
-- **Total Problems Solved:** 20
-- **Easy:** 10 🟢
+- **Total Problems Solved:** 21
+- **Easy:** 11 🟢
 - **Medium:** 10 🟡
 - **Hard:** 0 🔴
 
@@ -21,6 +21,7 @@ My LeetCode solutions, automatically synced from [LeetCode](https://leetcode.com
 | [26. Remove Duplicates from Sorted Array](https://leetcode.com/problems/remove-duplicates-from-sorted-array/submissions/1985631447/) | 🟢 Easy | python3 | 2026-04-22 |
 | [283. Move Zeroes](https://leetcode.com/problems/move-zeroes/submissions/2211619675/) | 🟢 Easy | python3 | 2026-12-12 |
 | [283. Move Zeroes](https://leetcode.com/problems/move-zeroes/description/) | 🟢 Easy | python3 | 2026-12-12 |
+| [344. Reverse String](https://leetcode.com/problems/reverse-string/submissions/2215264431/) | 🟢 Easy | python3 | 2026-12-12 |
 | [83. Remove Duplicates from Sorted List](https://leetcode.com/problems/remove-duplicates-from-sorted-list/submissions/1985615936/) | 🟢 Easy | python3 | 2026-04-22 |
 | [977. Squares of a Sorted Array](https://leetcode.com/problems/squares-of-a-sorted-array/solutions/) | 🟢 Easy | python3 | 2026-04-23 |
 | [11. Container With Most Water](https://leetcode.com/problems/container-with-most-water/submissions/956336558/) | 🟡 Medium | python3 | 2026-04-17 |
