@@ -1,9 +1,9 @@
 #
 # Problem: 75. Sort Colors
 # Difficulty: Medium
-# Link: https://leetcode.com/problems/sort-colors/
+# Link: https://leetcode.com/problems/sort-colors/description/
 # Language: python3
-# Date: 2026-12-06
+# Date: 2026-12-12
 
 
 class Solution:
