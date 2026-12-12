@@ -1,7 +1,7 @@
 #
 # Problem: 283. Move Zeroes
 # Difficulty: Easy
-# Link: https://leetcode.com/problems/move-zeroes/submissions/2211619675/
+# Link: https://leetcode.com/problems/move-zeroes/description/
 # Language: python3
 # Date: 2026-12-12
 
